@@ -1,0 +1,4 @@
+com/haydikodlayalim/client/contract/AccountDto.class
+com/haydikodlayalim/messaging/TicketNotification.class
+com/haydikodlayalim/client/AccountServiceClient.class
+com/haydikodlayalim/client/FeignConfig.class

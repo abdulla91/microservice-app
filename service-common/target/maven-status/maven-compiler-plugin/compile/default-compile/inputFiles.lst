@@ -1,0 +1,4 @@
+/workspace/service-common/src/main/java/com/haydikodlayalim/messaging/TicketNotification.java
+/workspace/service-common/src/main/java/com/haydikodlayalim/client/contract/AccountDto.java
+/workspace/service-common/src/main/java/com/haydikodlayalim/client/FeignConfig.java
+/workspace/service-common/src/main/java/com/haydikodlayalim/client/AccountServiceClient.java

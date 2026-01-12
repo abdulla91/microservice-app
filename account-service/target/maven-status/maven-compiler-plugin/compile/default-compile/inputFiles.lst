@@ -1,0 +1,7 @@
+/workspace/account-service/src/main/java/com/haydikodlayalim/accountservice/configuration/CassandraConfiguration.java
+/workspace/account-service/src/main/java/com/haydikodlayalim/accountservice/AccountServiceApplication.java
+/workspace/account-service/src/main/java/com/haydikodlayalim/accountservice/configuration/CustomBeanFactory.java
+/workspace/account-service/src/main/java/com/haydikodlayalim/accountservice/repo/AccountRepository.java
+/workspace/account-service/src/main/java/com/haydikodlayalim/accountservice/entity/Account.java
+/workspace/account-service/src/main/java/com/haydikodlayalim/accountservice/service/AccountService.java
+/workspace/account-service/src/main/java/com/haydikodlayalim/accountservice/api/AccountApi.java

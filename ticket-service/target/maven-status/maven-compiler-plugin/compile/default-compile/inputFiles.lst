@@ -1,0 +1,15 @@
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/model/TicketStatus.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/model/BaseEntityModel.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/repository/es/TicketElasticRepository.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/repository/TicketRepository.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/config/TicketConfiguration.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/dto/TicketDto.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/service/TicketNotificationService.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/service/impl/TicketNotificationServiceImpl.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/model/PriorityType.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/service/TicketService.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/service/impl/TicketServiceImpl.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/model/es/TicketModel.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/TicketApplication.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/model/Ticket.java
+/workspace/ticket-service/src/main/java/com/haydikodlayalim/ticketservice/api/TicketApi.java
